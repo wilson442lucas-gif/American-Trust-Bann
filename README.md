@@ -1,2 +1,2 @@
-# American-Trust-Bann
+# American-Trust-Bank
 Online banking admin 
